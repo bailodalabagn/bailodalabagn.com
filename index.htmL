@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MAMADOU BAILO DIALLO | Portfolio</title>
+<meta name="description" content="Portfolio professionnel Mamadou Bailo Diallo">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter;background:#020617;color:white}
+
+/* LOADER */
+#loader{position:fixed;width:100%;height:100%;background:#020617;display:flex;justify-content:center;align-items:center;z-index:9999}
+.spinner{width:80px;height:80px;border:4px solid rgba(255,255,255,.1);border-top:4px solid #818cf8;border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{100%{transform:rotate(360deg)}}
+
+/* PARTICLES */
+#particles-js{position:fixed;width:100%;height:100%;z-index:-1}
+
+/* NAV */
+nav{position:fixed;width:100%;padding:18px;display:flex;justify-content:center;gap:40px;background:rgba(255,255,255,.05);backdrop-filter:blur(20px);z-index:10}
+nav a{color:white;text-decoration:none}
+nav a:hover{color:#818cf8}
+
+/* HERO */
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+
+/* PHOTO PREMIUM */
+.profile{
+width:220px;height:220px;border-radius:50%;object-fit:cover;
+box-shadow:0 30px 80px rgba(0,0,0,.6);
+animation:float 4s ease-in-out infinite;
+position:relative
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+.profile::before{
+content:"";position:absolute;top:-8px;left:-8px;right:-8px;bottom:-8px;
+border-radius:50%;background:linear-gradient(45deg,#818cf8,#22d3ee,#818cf8);
+filter:blur(15px);z-index:-1;animation:rotateBorder 6s linear infinite
+}
+@keyframes rotateBorder{100%{transform:rotate(360deg)}}
+
+h1{font-size:48px;background:linear-gradient(to right,#818cf8,#22d3ee);-webkit-background-clip:text;color:transparent}
+
+/* SOCIAL */
+.social{margin-top:20px;font-size:28px;display:flex;gap:25px;justify-content:center}
+.social a{color:white;transition:.3s}
+.social a:hover{color:#818cf8;transform:scale(1.2)}
+
+/* GLASS */
+.glass{max-width:1000px;margin:50px auto;padding:40px;border-radius:20px;background:rgba(255,255,255,.05);backdrop-filter:blur(20px);transition:.4s}
+.glass:hover{transform:translateY(-10px);box-shadow:0 25px 60px rgba(0,0,0,.6)}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+
+/* TIMELINE */
+.timeline{border-left:3px solid #818cf8;padding-left:25px}
+.timeline-item{margin-bottom:40px;position:relative}
+.timeline-item::before{content:"";position:absolute;left:-34px;top:5px;width:14px;height:14px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
+
+/* ANIMATION */
+.page{opacity:0;transform:translateY(60px);transition:1s}
+.page.show{opacity:1;transform:translateY(0)}
+
+footer{text-align:center;padding:60px}
+
+</style>
+</head>
+
+<body>
+
+<div id="loader"><div class="spinner"></div></div>
+<div id="particles-js"></div>
+
+<nav>
+<a href="#profil">Profil</a>
+<a href="#experience">Expérience</a>
+<a href="#formation">Formation</a>
+<a href="#competences">Compétences</a>
+<a href="#langues">Langues</a>
+<a href="#interets">Centres d’intérêt</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero page">
+<div>
+<img src="photo.jpg" class="profile">
+<h1>MAMADOU BAILO DIALLO</h1>
+<p><strong>Spécialiste en stratégie de médias sociaux • Community Manager • Designer Graphique • Technicien IT</strong></p>
+<p>📍 Ratoma Centre Plateau / Conakry, Guinée</p>
+<p>📞 +224 625 70 06 71</p>
+<p>📧 mamadou.bailo.diallo.gn@gmail.com</p>
+
+<div class="social">
+<a href="https://www.linkedin.com/in/bailo-dalaba-gn" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.facebook.com/bailodalabagn" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://x.com/bailodalabagn" target="_blank"><i class="fab fa-x-twitter"></i></a>
+</div>
+</div>
+</section>
+
+<!-- PROFIL -->
+<section id="profil" class="glass page">
+<h2>PROFIL PROFESSIONNEL</h2>
+<p>Professionnel polyvalent en communication digitale, stratégie social media et technologies informatiques, titulaire d’une licence en informatique. J’accompagne entreprises, des organisations et des professionnels dans l’optimisation de leur présence en ligne, la création de contenus visuels impactants et la mise en place de stratégies digitales performantes. Mon expertise couvre la gestion des réseaux sociaux, le design graphique, la production audiovisuelle et la maintenance informatique.</p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="glass page">
+<h2>EXPÉRIENCE PROFESSIONNELLE</h2>
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Responsable Communication & Développement — Institut de Gestion Sociale (IGESS) — Temps plein</h3>
+<p>Février 2024 – Aujourd’hui</p>
+<ul>
+<li>Optimisation de la présence digitale (création page LinkedIn professionnelle, fiche Google Business, optimisation Facebook).</li>
+<li>Lancement et gestion de campagnes publicitaires ciblées.</li>
+<li>Certification et optimisation de la page Facebook institutionnelle.</li>
+<li>Structuration de la communication interne et externe.</li>
+<li>Conception graphique : certificats, Kakémonos, cartes de visite, bloc-notes, stylos personnalisés, signatures mails professionnelles, dépliants, visuels réseaux sociaux...</li>
+<li>Production multimédia : photographie, captation vidéo, retouche et montage.</li>
+<li>Support IT : maintenance informatique préventive et corrective, réinstallation systèmes, mises à jour logicielles.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<h3>Consultant / Freelance — Stratégie Social Media & Communication Digitale</h3>
+<p>2014 – Aujourd'hui</p>
+<ul>
+<li>Création, optimisation, certification et gestion de pages professionnelles et institutionnelles.</li>
+<li>Élaboration de stratégies social media et calendriers éditoriaux.</li>
+<li>Audit et optimisation de présence digitale (SEO/SEA).</li>
+<li>Gestion de communautés et analyse des performances (KPI).</li>
+<li>Projets: Ledjely.com, AJERAD, HAWA TECH, Institut de Gestion Sociale, Donkin Leppi Dalaba, LEI'S DECO...et plusieurs personnalités publiques et professionnelles.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<h3>Designer Graphique — Freelance</h3>
+<p>2019 – Aujourd’hui</p>
+<ul>
+<li>Création d’identités visuelles et logos (WEG BTP SARLU, AJERAD, HAWA TECH...).</li>
+<li>Conception de supports de communication visuelle et imprimables.</li>
+<li>Design pour réseaux sociaux et supports marketing.</li>
+<li>Création des signatures électroniques.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<h3>Assistant Formateur — Programmes de formation professionnelle </h3>
+<p>2024 – Aujourd’hui</p>
+<ul>
+<li>Formation en Management Stratégique — Chambre de Commerce et d’Industrie de Guinée (2024)</li>
+<p>Appui à la formation des cadres et dirigeants sur la planification stratégique, la prise de décision et la gestion organisationnelle.</p>
+<li>Management des Équipes — IBS Group, Grands Moulins de Guinée, Mayelia, Credit Kash, UMS, Space Plast (2024 – 2025)</li>
+<p>Assistance à l’animation de sessions de formation en leadership, gestion d’équipe, performance organisationnelle et cohésion professionnelle.</p>
+<li>Formation des Formateurs (Train the Trainer) — Moto Engil (2025)</li>
+<p>Contribution au développement des compétences pédagogiques et méthodologiques des formateurs internes.</p>
+<li>Maîtrise de la Négociation Commerciale & Excellence Terrain — JTI (2025)</li>
+<p>Formation sur techniques de vente, négociation et performance commerciale terrain.</p>
+<li>Team Building & Cohésion d’Équipe — Vistagui (2025)</li>
+<p>Organisation et facilitation d’activités de renforcement de la collaboration et de la dynamique d’équipe.</p>
+</ul>
+</div>
+
+
+</div>
+</section>
+
+<!-- FORMATION -->
+<section id="formation" class="glass page">
+<h2>FORMATION</h2>
+<ul>
+<li>Licence Informatique — Université de Labé — 2020 – 2023</li>
+<li>Formation des formateurs — IGESS, Avril 2025</li>
+<li>Concepts Généraux de la Sécurité Informatique — Orange Digital Center, Janv. 2024</li>
+<li>Community Management & Stratégie Digitale — Orange Digital Center, Déc. 2023</li>
+<li>UX Design (Figma) — Africa Digitale Académie, Nov. 2023</li>
+<li>Adobe Photoshop, Illustrator, Premiere Pro — LinkedIn Learning, 2023</li>
+<li>Maintenance Informatique (matérielle et logicielle) — 2022</li>
+</ul>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences" class="glass page">
+<h2>COMPÉTENCES</h2>
+<div class="grid">
+
+<div>
+<h3>Stratégie Digitale & Markéting</h3>
+<ul>
+<li>Community management</li>
+<li>Création, optimisation, gestion et certification des pages professionnelless</li>
+<li>Publicité digitale (Facebook Ads, Instagram Ads, google Ads, LinkedIn Ads...)</li>
+<li>Référencement SEO / SEA</li>
+<li>Copywhriting</li>
+<li>Veille concurentielle</li>
+<li>Analyse des performances (KPI, reporting)</li>
+</ul>
+</div>
+
+<div>
+<h3>Design & Création</h3>
+<ul>
+<li>Adobe Photoshop</li>
+<li>Adobe Illustrator</li>
+<li>Adobe Premiere Pro</li>
+<li>Capcut</li>
+<li>Canva</li>
+<li>Figma</li>
+<li>Création d’identité visuelle et branding</li>
+</ul>
+</div>
+
+<div>
+<h3>Production Multimédia</h3>
+<ul>
+<li>Photographie et vidéo</li>
+<li>Montage vidéo</li>
+<li>Retouche photo</li>
+<li>Création de contenus visuels</li>
+</ul>
+</div>
+
+<div>
+<h3>Informatique & IT</h3>
+<ul>
+<li>Maintenance matérielle et logicielle</li>
+<li>Installation et mise à jour systèmes</li>
+<li>Support technique</li>
+<li>Sécurité informatique</li>
+</ul>
+</div>
+
+<div>
+<h3>Intelligence Artificielle</h3>
+<ul>
+<li>Utilisation d’outils d’IA générative pour création de contenus et visuels</li>
+<li>Optimisation de production digitale</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="langues" class="glass page">
+<h2>LANGUES</h2>
+<ul>
+<li>Poular — Langue maternelle</li>
+<li>Français — Courant</li>
+<li>Anglais — Niveau débutant</li>
+</ul>
+</section>
+
+<section id="interets" class="glass page">
+<h2>CENTRES D’INTÉRÊT</h2>
+<ul>
+<li>Sport</li>
+<li>Lecture</li>
+<li>Technologies et innovation digitale</li>
+</ul>
+</section>
+
+<footer>
+<p>Tous droits réservés © 2026 — Mamadou Bailo DIALLO</p>
+<div class="social">
+<a href="https://www.linkedin.com/in/bailo-dalaba-gn"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.facebook.com/bailodalabagn"><i class="fab fa-facebook"></i></a>
+<a href="https://x.com/bailodalabagn"><i class="fab fa-x-twitter"></i></a>
+</div>
+</footer>
+
+<script>
+window.addEventListener("load",()=>{setTimeout(()=>loader.style.display="none",1000)});
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")});
+});
+document.querySelectorAll(".page").forEach(p=>observer.observe(p));
+
+particlesJS("particles-js",{particles:{number:{value:80},size:{value:3},move:{speed:1},line_linked:{enable:true},color:{value:"#818cf8"}},interactivity:{events:{onhover:{enable:true,mode:"repulse"}}}});
+</script>
+
+</body>
+</html>
